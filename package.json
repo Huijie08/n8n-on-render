@@ -1,0 +1,16 @@
+{
+  "name": "n8n-on-render",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=18 <22"
+  },
+  "scripts": {
+    "start": "n8n start",
+    "build": "echo \"skip build\""
+  },
+  "dependencies": {
+    "n8n": "^1.60.0"
+  }
+}
